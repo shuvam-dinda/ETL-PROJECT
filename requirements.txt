@@ -1,0 +1,6 @@
+polars
+pantab
+aiohttp
+pandas
+python-dotenv
+asyncio
